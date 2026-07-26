@@ -6,6 +6,6 @@
 working on nothing rn<br>
 
 
-<a href="https://x.com/bys_exe">x</a> | <a href="mailto:batchuyugasai@gmail.com">email</a> | <a href="https://discord.com/users/502799758868480000">discord<a/> | <a href="https://www.reddit.com/user/bys_exe/">reddit</a>
+<a href="https://bys-exe.github.io">portfolio</a> | <a href="https://x.com/bys_exe">x</a> | <a href="mailto:batchuyugasai@gmail.com">email</a> | <a href="https://discord.com/users/502799758868480000">discord<a/>
 
 </div>
