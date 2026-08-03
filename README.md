@@ -1,5 +1,6 @@
 
-<div align='center'> <img src=https://media1.tenor.com/m/1YQ9xsWSczAAAAAC/gto-great-teacher-onizuka.gif></div>
+<div align='center'> <img width="2400" height="640" alt="amon-banner" src="https://github.com/user-attachments/assets/3e8fa250-60fa-477f-a547-1f2730a28ce7" />
+</div>
 
 <div align='center'> 
 
